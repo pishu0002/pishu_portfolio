@@ -1,6 +1,6 @@
-# Prashanth Balaji — Software Engineer
+# Prashanth Balaji — Software Engineer II
 
-A professional portfolio covering full-stack development, AI application interfaces, image-analysis integration, and cloud release infrastructure.
+A professional portfolio covering Philips Image Guided Therapy experience, C# and full-stack development, AI engineering tools, IRT image-analysis workflows and cloud delivery.
 
 - [Portfolio website](https://pishu0002.github.io/pishu_portfolio/)
 - [Download resume](./Prashanth_Balaji_Resume.pdf)
@@ -29,4 +29,4 @@ The production build is written to `dist/` with relative, root-level assets. Thi
 
 ## Project attribution
 
-Academic projects are labeled as such. Agri Multiway Analyzer includes its repository's original authorship credits in the portfolio; no sole original authorship is claimed. The portfolio distinguishes completed work from artefact detection, which remains in progress.
+Academic projects are labeled as such. Agri Multiway Analyzer includes its repository's original authorship credits in the portfolio; no sole original authorship is claimed. Professional experience separates Software Engineer II, Software Engineer I and internship contributions. IRT migration, icon recognition, OCR, value matching, artefact detection, frame-speed checks and AI interfaces are grouped together. CaseCraft, Traceability, RepoHarbor, TestPilot and LOOM are explained within Philips experience.
